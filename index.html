@@ -485,6 +485,11 @@ const fields = {
   slot: document.getElementById('f-slot')
 };
 const mark = (el, ok) => el.closest('.field').classList.toggle('invalid', !ok);
+Object.values(fields).forEach(el => {
+  ['input', 'change', 'blur'].forEach(ev => el.addEventListener(ev, () => {
+    if (el.closest('.field').classList.contains('invalid')) validate();
+  }));
+});
 
 function validate() {
   const okName = fields.name.value.trim().length >= 2;
