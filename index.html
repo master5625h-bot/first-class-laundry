@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>First Class Laundry &amp; Dry Cleaner — Free Pickup &amp; Delivery</title>
+<meta name="description" content="Wash &amp; fold, dry cleaning, ironing, blanket &amp; curtain cleaning aur shoe cleaning. Free pickup &amp; delivery. Pickup book karne ke liye call ya WhatsApp karein.">
+<meta name="theme-color" content="#0b6bcb">
+<meta property="og:title" content="First Class Laundry &amp; Dry Cleaner">
+<meta property="og:description" content="Free pickup &amp; delivery. Wash &amp; fold, dry cleaning, ironing, blanket &amp; curtain, shoe cleaning.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230b6bcb'/%3E%3Ctext x='32' y='43' font-family='system-ui,sans-serif' font-size='28' font-weight='700' fill='white' text-anchor='middle'%3EFC%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --ink:#0f1b2d; --muted:#5b6b80; --line:#e2eaf3;
+    --brand:#0b6bcb; --brand-dark:#0857a6; --mint:#12b8a6;
+    --bg:#f5f9fd; --card:#ffffff; --radius:18px;
+    --shadow:0 10px 30px rgba(15,27,45,.08);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Devanagari",sans-serif;
+    line-height:1.55;-webkit-font-smoothing:antialiased}
+  img{max-width:100%}
+  a{color:inherit}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+  h1,h2,h3{margin:0;line-height:1.2;letter-spacing:-.02em}
+  h2{font-size:clamp(22px,5vw,30px)}
+  p{margin:0}
+
+  /* demo bar */
+  .demo-bar{background:#fff4d6;color:#6b4b00;font-size:12.5px;text-align:center;
+    padding:8px 14px;border-bottom:1px solid #f0dfae}
+
+  /* header */
+  header.site{position:sticky;top:0;z-index:30;background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .bar{display:flex;align-items:center;gap:12px;padding:11px 0}
+  .logo{width:42px;height:42px;border-radius:12px;flex:0 0 auto;
+    background:linear-gradient(135deg,var(--brand),var(--mint));color:#fff;
+    display:grid;place-items:center;font-weight:800;font-size:15px;letter-spacing:.5px}
+  .brand-name{font-weight:750;font-size:15px;line-height:1.15}
+  .brand-sub{font-size:11.5px;color:var(--muted)}
+  .bar .call{margin-left:auto;display:inline-flex;align-items:center;gap:7px;
+    background:var(--brand);color:#fff;text-decoration:none;font-weight:650;font-size:14px;
+    padding:10px 14px;border-radius:999px;white-space:nowrap}
+  .bar .call svg{width:15px;height:15px}
+
+  /* hero */
+  .hero{padding:30px 0 26px;background:
+    radial-gradient(900px 380px at 85% -60%, #d9f2ff 0%, transparent 70%),
+    radial-gradient(700px 320px at 0% 0%, #e2fbf7 0%, transparent 65%)}
+  .pill{display:inline-flex;align-items:center;gap:8px;background:#e7f8f4;color:#0a7a6d;
+    font-size:12.5px;font-weight:700;padding:7px 12px;border-radius:999px;border:1px solid #c9efe8}
+  .pill .dot{width:7px;height:7px;border-radius:50%;background:var(--mint)}
+  .hero h1{margin:14px 0 0;font-size:clamp(28px,7.4vw,46px);font-weight:800}
+  .hero .lead{margin-top:12px;color:var(--muted);font-size:clamp(15px,3.9vw,17.5px);max-width:46ch}
+  .cta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;
+    font:inherit;font-weight:700;font-size:15.5px;padding:14px 20px;border-radius:14px;
+    border:1px solid transparent;cursor:pointer;text-decoration:none;transition:transform .12s ease}
+  .btn:active{transform:scale(.985)}
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(11,107,203,.25)}
+  .btn-primary:hover{background:var(--brand-dark)}
+  .btn-ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+  .btn svg{width:17px;height:17px}
+  .hero .phone-line{margin-top:14px;font-size:13.5px;color:var(--muted)}
+  .hero .phone-line b{color:var(--ink)}
+
+  /* section shell */
+  section{padding:30px 0}
+  .sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:16px;flex-wrap:wrap}
+  .sec-head p{font-size:13.5px;color:var(--muted)}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+
+  /* services */
+  .services{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  @media(min-width:760px){.services{grid-template-columns:repeat(3,1fr)}}
+  .service{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px}
+  .service .ico{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;
+    background:#eaf3ff;color:var(--brand);margin-bottom:10px}
+  .service .ico svg{width:20px;height:20px}
+  .service h3{font-size:15px}
+  .service p{margin-top:5px;font-size:13px;color:var(--muted)}
+
+  /* rates */
+  .rate-note{display:flex;gap:10px;align-items:flex-start;background:#fff;border:1px dashed #b9d3ee;
+    border-radius:14px;padding:12px 14px;font-size:13px;color:#33506e;margin-bottom:14px}
+  .rate-note svg{width:16px;height:16px;flex:0 0 auto;margin-top:2px;color:var(--brand)}
+  table.rates{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);
+    border-radius:16px;overflow:hidden}
+  table.rates th,table.rates td{padding:13px 14px;text-align:left;font-size:14.5px;border-bottom:1px solid var(--line)}
+  table.rates th{font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);
+    background:#f7fbff;font-weight:700}
+  table.rates tr:last-child td{border-bottom:0}
+  table.rates td.price{text-align:right;font-weight:750;white-space:nowrap;color:var(--ink)}
+  table.rates td.price .blank{color:#98a8ba;font-weight:600}
+  table.rates td .unit{display:block;font-size:11.5px;color:var(--muted);font-weight:500}
+
+  /* steps */
+  .steps{display:grid;gap:12px;grid-template-columns:1fr}
+  @media(min-width:700px){.steps{grid-template-columns:repeat(3,1fr)}}
+  .step{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px;display:flex;gap:12px}
+  .step .num{flex:0 0 auto;width:28px;height:28px;border-radius:9px;background:#eaf3ff;color:var(--brand);
+    display:grid;place-items:center;font-weight:800;font-size:13px}
+  .step h3{font-size:14.5px}
+  .step p{font-size:13px;color:var(--muted);margin-top:3px}
+
+  /* booking */
+  .book-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    box-shadow:var(--shadow);padding:20px}
+  .book-card h2{font-size:clamp(21px,5vw,26px)}
+  .book-card .sub{color:var(--muted);font-size:13.5px;margin-top:6px}
+  form{margin-top:16px;display:grid;gap:12px}
+  @media(min-width:680px){form{grid-template-columns:1fr 1fr}
+    form .full{grid-column:1/-1}}
+  label{display:block;font-size:12.5px;font-weight:700;color:#33475f;margin-bottom:5px}
+  input,select,textarea{width:100%;font:inherit;font-size:15px;padding:12px 13px;border-radius:12px;
+    border:1px solid #d6e2ef;background:#fbfdff;color:var(--ink)}
+  input:focus,select:focus,textarea:focus{outline:2px solid #bfdcff;outline-offset:1px;border-color:var(--brand)}
+  textarea{resize:vertical;min-height:70px}
+  .field{min-width:0}
+  .err{display:none;color:#b42318;font-size:12px;margin-top:4px}
+  .field.invalid .err{display:block}
+  .field.invalid input,.field.invalid select,.field.invalid textarea{border-color:#f0a9a2;background:#fff8f7}
+  .submit-row{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+  .submit-row .btn{flex:1 1 240px}
+  .form-note{font-size:12px;color:var(--muted);grid-column:1/-1}
+  .success{display:none;margin-top:14px;background:#eafaf5;border:1px solid #bfe9dd;border-radius:14px;padding:14px}
+  .success.on{display:block}
+  .success h3{font-size:14.5px;color:#0a7a6d}
+  .success p{font-size:13px;color:#245a52;margin-top:4px}
+  .success pre{margin:10px 0 0;white-space:pre-wrap;font:12.5px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;
+    background:#fff;border:1px solid #cdeee5;border-radius:10px;padding:10px;color:#2b4a45}
+  .success a{display:inline-block;margin-top:10px;font-weight:700;font-size:13px;color:var(--brand)}
+
+  /* gallery */
+  .gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+  @media(min-width:700px){.gallery{grid-template-columns:repeat(3,1fr)}}
+  .shot{position:relative;aspect-ratio:4/3;border-radius:14px;border:1.5px dashed #b9d3ee;
+    background:linear-gradient(135deg,#f2f8ff,#eefaf8);display:grid;place-items:center;text-align:center;
+    color:#7c93ac;font-size:12.5px;padding:10px}
+  .shot svg{width:22px;height:22px;display:block;margin:0 auto 6px;color:#9db7cf}
+
+  /* area + map */
+  .two{display:grid;gap:14px}
+  @media(min-width:760px){.two{grid-template-columns:1.05fr .95fr}}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  .chip{font-size:12.5px;padding:7px 11px;border-radius:999px;border:1.5px dashed #c4d6e8;
+    color:#6c8399;background:#fff}
+  .mapbox{position:relative;border-radius:16px;overflow:hidden;border:1.5px dashed #b9d3ee;
+    background:
+      linear-gradient(0deg,rgba(255,255,255,.65),rgba(255,255,255,.65)),
+      repeating-linear-gradient(0deg,#dcebf8 0 1px,transparent 1px 34px),
+      repeating-linear-gradient(90deg,#dcebf8 0 1px,transparent 1px 34px);
+    min-height:200px;display:grid;place-items:center;text-align:center;padding:20px}
+  .mapbox .pin{width:34px;height:34px;border-radius:50% 50% 50% 4px;background:var(--brand);
+    transform:rotate(-45deg);margin:0 auto 12px;box-shadow:0 6px 14px rgba(11,107,203,.3)}
+  .mapbox p{font-size:13px;color:#4a6a86;max-width:30ch;margin:0 auto}
+  .mapbox .btn{margin-top:14px;font-size:13.5px;padding:10px 16px}
+
+  /* footer */
+  footer.site{margin-top:10px;background:#0f1b2d;color:#c6d3e2;padding:26px 0 30px}
+  footer .fgrid{display:grid;gap:16px}
+  @media(min-width:760px){footer .fgrid{grid-template-columns:1.2fr 1fr 1fr}}
+  footer h3{color:#fff;font-size:14px;margin-bottom:8px}
+  footer a{color:#fff;text-decoration:none;font-weight:650}
+  footer .muted{color:#8fa3b9;font-size:12.5px}
+  footer ul{list-style:none;margin:0;padding:0;display:grid;gap:7px;font-size:13.5px}
+  .fbot{margin-top:20px;padding-top:16px;border-top:1px solid #22334a;font-size:12px;color:#8fa3b9}
+  .sticky-call{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;gap:10px;
+    padding:10px 14px;background:rgba(255,255,255,.96);border-top:1px solid var(--line);
+    backdrop-filter:blur(10px)}
+  .sticky-call .btn{flex:1;padding:13px 16px;font-size:15px}
+  .sticky-call .btn-ghost{flex:0 0 auto;padding:13px 16px}
+  body{padding-bottom:78px}
+  @media(min-width:760px){.sticky-call{display:none}body{padding-bottom:0}}
+</style>
+</head>
+<body>
+
+<div class="demo-bar">
+  Demo sample — rates, service area aur photos owner ki confirmation ke baad bharne hain.
+</div>
+
+<header class="site">
+  <div class="wrap bar">
+    <div class="logo" aria-hidden="true">FC</div>
+    <div>
+      <div class="brand-name">First Class Laundry</div>
+      <div class="brand-sub">&amp; Dry Cleaner · Free pickup &amp; delivery</div>
+    </div>
+    <a class="call" href="tel:PHONE_DIAL">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6.6 3h2.2l1.6 4-2 1.4a11 11 0 0 0 5.2 5.2l1.4-2 4 1.6v2.2A2.6 2.6 0 0 1 16.4 18C10 17.4 6.6 14 6 7.6A2.6 2.6 0 0 1 6.6 3z"/></svg>
+      Call
+    </a>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="wrap">
+      <span class="pill"><span class="dot"></span> Free pickup &amp; delivery</span>
+      <h1>Kapde ghar se le jaate hain,<br>saaf karke wapas laate hain.</h1>
+      <p class="lead">Wash &amp; fold, dry cleaning, ironing, blanket &amp; curtain aur shoe cleaning. Bas ek call ya WhatsApp — pickup hum kar lenge.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#booking">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M8 2v4M16 2v4M3 9h18M5 5h14a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2z"/></svg>
+          Pickup book karo
+        </a>
+        <a class="btn btn-ghost" href="WHATSAPP_LINK" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 2a8 8 0 0 1 0 16 8 8 0 0 1-4.2-1.2l-.5-.3-2.6.7.7-2.5-.3-.5A8 8 0 0 1 12 4zm-3.3 4c-.2 0-.5.1-.7.4-.3.3-.9.9-.9 2s.8 2.2 1 2.4c.1.2 1.6 2.6 4 3.5 1.9.8 2.3.6 2.7.6.5 0 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2 0-.1-.2-.2-.4-.3l-1.5-.7c-.2-.1-.4-.1-.5.1l-.6.8c-.1.2-.3.2-.5.1a6.5 6.5 0 0 1-1.9-1.2 7 7 0 0 1-1.3-1.6c-.1-.2 0-.3.1-.4l.4-.5.3-.5v-.5l-.7-1.6c-.1-.3-.3-.3-.4-.3z"/></svg>
+          WhatsApp
+        </a>
+      </div>
+      <p class="phone-line">Phone: <b><a id="hero-phone" href="tel:PHONE_DIAL" style="text-decoration:none">PHONE_DISPLAY</a></b> · Pickup slot aap choose karte hain</p>
+    </div>
+  </div>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Kya kya saaf karte hain</h2>
+      </div>
+      <div class="services" id="services-grid"><!-- rendered from SERVICES --></div>
+    </div>
+  </section>
+
+  <section id="rates">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Rate list</h2>
+        <p>Per kg / per piece</p>
+      </div>
+      <div class="rate-note">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v4h1"/></svg>
+        <span>Rate demo me blank hain. Owner apne rate daal de — bas <b>RATES</b> list me numbers badalne hain.</span>
+      </div>
+      <table class="rates">
+        <thead><tr><th>Item</th><th style="text-align:right">Rate</th></tr></thead>
+        <tbody id="rates-body"><!-- rendered from RATES --></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="how">
+    <div class="wrap">
+      <div class="sec-head"><h2>Kaam kaise hota hai</h2></div>
+      <div class="steps">
+        <div class="step"><div class="num">1</div><div><h3>Book karo</h3><p>Call, WhatsApp ya neeche form — naam, phone aur address bata do.</p></div></div>
+        <div class="step"><div class="num">2</div><div><h3>Pickup</h3><p>Bataaye gaye slot pe kapde ghar se le liye jaate hain.</p></div></div>
+        <div class="step"><div class="num">3</div><div><h3>Delivery</h3><p>Saaf, press kiye kapde wapas ghar pe — free pickup &amp; delivery.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="booking">
+    <div class="wrap">
+      <div class="book-card">
+        <h2>Free pickup book karein</h2>
+        <p class="sub">Form bhar ke bhejein — booking seedha WhatsApp pe chali jaayegi.</p>
+        <form id="booking-form" novalidate>
+          <div class="field">
+            <label for="f-name">Naam</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" placeholder="Aapka naam">
+            <div class="err">Naam likhein.</div>
+          </div>
+          <div class="field">
+            <label for="f-phone">Phone</label>
+            <input id="f-phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="10 digit mobile number">
+            <div class="err">10 digit ka mobile number likhein.</div>
+          </div>
+          <div class="field full">
+            <label for="f-address">Address</label>
+            <textarea id="f-address" name="address" placeholder="Ghar / flat, gali, landmark"></textarea>
+            <div class="err">Address likhein.</div>
+          </div>
+          <div class="field">
+            <label for="f-slot">Pickup slot</label>
+            <select id="f-slot" name="slot">
+              <option value="">Slot choose karein</option>
+              <option>Aaj shaam</option>
+              <option>Kal subah</option>
+              <option>Kal shaam</option>
+              <option>Koi bhi time — call karke decide karein</option>
+            </select>
+            <div class="err">Slot choose karein.</div>
+          </div>
+          <div class="field">
+            <label for="f-service">Service</label>
+            <select id="f-service" name="service">
+              <option value="">Pata nahi / sab kuch</option>
+              <option>Wash &amp; fold</option>
+              <option>Dry cleaning</option>
+              <option>Ironing / pressing</option>
+              <option>Blanket &amp; curtain</option>
+              <option>Shoe cleaning</option>
+            </select>
+          </div>
+          <div class="field full">
+            <label for="f-note">Note (optional)</label>
+            <input id="f-note" name="note" type="text" placeholder="Jaise: 8-10 kapde, shaam 6 baje ke baad">
+          </div>
+          <div class="submit-row">
+            <button class="btn btn-primary" type="submit">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 2a8 8 0 0 1 0 16 8 8 0 0 1-4.2-1.2l-.5-.3-2.6.7.7-2.5-.3-.5A8 8 0 0 1 12 4z"/></svg>
+              WhatsApp pe booking bhejo
+            </button>
+            <a class="btn btn-ghost" href="tel:PHONE_DIAL">Call karo</a>
+          </div>
+          <p class="form-note">Booking confirm karne ke liye hum call ya WhatsApp pe reply karenge.</p>
+        </form>
+        <div class="success" id="success">
+          <h3>Booking ready hai</h3>
+          <p>WhatsApp khul raha hai — bas send dabana hai. Agar na khule to neeche wala link use karein.</p>
+          <pre id="success-text"></pre>
+          <a id="success-link" href="#" target="_blank" rel="noopener">WhatsApp pe kholo</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Photos</h2>
+        <p>Owner ki photos yahan lagengi</p>
+      </div>
+      <div class="gallery" id="gallery-grid"><!-- rendered from GALLERY --></div>
+    </div>
+  </section>
+
+  <section id="area">
+    <div class="wrap two">
+      <div class="card" style="padding:20px">
+        <h2 style="font-size:clamp(20px,4.6vw,24px)">Service area</h2>
+        <p style="color:var(--muted);font-size:13.5px;margin-top:6px">
+          Pickup area demo me blank hai. Owner apne mohalle / city ke naam bhar de — bas <b>AREAS</b> list badalni hai.
+        </p>
+        <div class="chips" id="area-chips"><!-- rendered from AREAS --></div>
+        <p style="color:var(--muted);font-size:13px;margin-top:14px">
+          Aapke area me pickup hai ya nahi — phone pe confirm kar lein.
+        </p>
+      </div>
+      <div>
+        <div class="mapbox">
+          <div>
+            <div class="pin" aria-hidden="true"></div>
+            <p>Map yahan aayega — shop ka address confirm hone par.</p>
+            <a class="btn btn-ghost" id="map-link" href="#" target="_blank" rel="noopener">Google Maps pe dhundhein</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <h3>First Class Laundry &amp; Dry Cleaner</h3>
+        <p class="muted">Free pickup &amp; delivery. Wash &amp; fold, dry cleaning, ironing, blanket &amp; curtain, shoe cleaning.</p>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <ul>
+          <li><a id="foot-phone" href="tel:PHONE_DIAL">PHONE_DISPLAY</a></li>
+          <li><a href="WHATSAPP_LINK" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a href="https://www.instagram.com/firstclasslaundry_/" target="_blank" rel="noopener">@firstclasslaundry_</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Timing</h3>
+        <ul>
+          <li class="muted">Timing confirm karni hai (owner)</li>
+          <li class="muted">Address confirm karna hai (owner)</li>
+        </ul>
+      </div>
+    </div>
+    <div class="fbot">
+      Ye ek demo website sample hai. Rates, timing, address aur photos abhi placeholder hain.
+    </div>
+  </div>
+</footer>
+
+<div class="sticky-call">
+  <a class="btn btn-primary" href="#booking">Pickup book karo</a>
+  <a class="btn btn-ghost" href="tel:PHONE_DIAL" aria-label="Call">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6.6 3h2.2l1.6 4-2 1.4a11 11 0 0 0 5.2 5.2l1.4-2 4 1.6v2.2A2.6 2.6 0 0 1 16.4 18C10 17.4 6.6 14 6 7.6A2.6 2.6 0 0 1 6.6 3z"/></svg>
+    Call
+  </a>
+</div>
+
+<script>
+/* ============================================================
+   EDIT KARNE KE LIYE — sirf ye blocks badalne hain
+   ============================================================ */
+const BIZ = {
+  name: "First Class Laundry & Dry Cleaner",
+  phoneDisplay: "96951 41508",     // jaisa page pe dikhega
+  phoneDial: "+919695141508",      // country code +91 maan liya hai — confirm karein
+  whatsapp: "919695141508",        // WhatsApp number with country code — confirm karein
+  instagram: "firstclasslaundry_"
+};
+
+// Rate list — price khali ("") hai to page pe "—" dikhega.
+// Owner ke rate daalne hain: price me number likh dein (jaise 60).
+const RATES = [
+  { item: "Wash & fold",                unit: "per kg",    price: "" },
+  { item: "Dry cleaning (shirt)",       unit: "per piece", price: "" },
+  { item: "Dry cleaning (suit / kurta)", unit: "per piece", price: "" },
+  { item: "Ironing / pressing",         unit: "per piece", price: "" },
+  { item: "Blanket / comforter",        unit: "per piece", price: "" },
+  { item: "Curtain",                    unit: "per piece", price: "" },
+  { item: "Shoe cleaning",              unit: "per pair",  price: "" }
+];
+
+// Service area — apne area ke naam yahan likhein
+const AREAS = ["", "", ""];
+
+// Photos — asli photos aane par gallery badal denge
+const GALLERY = [
+  "Wash & fold stack", "Dry cleaned suits", "Ironed shirts",
+  "Blanket cleaning", "Shoe cleaning", "Shop front"
+];
+
+const SERVICES = [
+  { title: "Wash & fold", text: "Roz ke kapde, per kg hisaab se.", icon: "basket" },
+  { title: "Dry cleaning", text: "Suit, saree, kurta, jacket — chemical wash.", icon: "hanger" },
+  { title: "Ironing / pressing", text: "Ek-ek piece press karke diya jaata hai.", icon: "iron" },
+  { title: "Blanket & curtain", text: "Rajai, comforter, parde — bade pieces.", icon: "blanket" },
+  { title: "Shoe cleaning", text: "Sneakers aur leather shoes ki safai.", icon: "shoe" }
+];
+
+/* ============================================================
+   Uske neeche code — normally chhune ki zaroorat nahi
+   ============================================================ */
+const ICONS = {
+  basket: '<path d="M4 9h16l-1.4 9.2A2 2 0 0 1 16.6 20H7.4a2 2 0 0 1-2-1.8L4 9z"/><path d="M8 9 10.5 4M16 9 13.5 4"/><path d="M9.5 13v3M14.5 13v3"/>',
+  hanger: '<path d="M12 7a2.2 2.2 0 1 1 2.2-2.2"/><path d="M12 7v2.2L4 14.4a1.4 1.4 0 0 0 .8 2.6h14.4a1.4 1.4 0 0 0 .8-2.6L12 9.2"/>',
+  iron: '<path d="M3 16h13a5 5 0 0 0 5-5V9H8a5 5 0 0 0-5 5v2z"/><path d="M3 20h18"/><path d="M11 9V6h6"/>',
+  blanket: '<path d="M4 6h16v12H4z"/><path d="M4 10h16M8 6v12M14 6v12"/>',
+  shoe: '<path d="M3 15h11l4 3h3v2H3z"/><path d="M3 15V9h3l2 3h4"/>'
+};
+const waLink = (msg) => "https://wa.me/" + BIZ.whatsapp + (msg ? "?text=" + encodeURIComponent(msg) : "");
+
+document.querySelectorAll('a[href="tel:PHONE_DIAL"]').forEach(a => a.href = "tel:" + BIZ.phoneDial);
+document.querySelectorAll('a[href="WHATSAPP_LINK"]').forEach(a => a.href = waLink(""));
+document.querySelectorAll('#hero-phone, #foot-phone').forEach(a => a.textContent = BIZ.phoneDisplay);
+document.getElementById('map-link').href =
+  "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(BIZ.name);
+
+document.getElementById('services-grid').innerHTML = SERVICES.map(s => `
+  <div class="service">
+    <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">${ICONS[s.icon]}</svg></div>
+    <h3>${s.title}</h3>
+    <p>${s.text}</p>
+  </div>`).join('');
+
+document.getElementById('rates-body').innerHTML = RATES.map(r => `
+  <tr>
+    <td>${r.item}<span class="unit">${r.unit}</span></td>
+    <td class="price">${r.price === "" ? '<span class="blank">₹ —</span>' : '₹' + r.price}</td>
+  </tr>`).join('');
+
+document.getElementById('area-chips').innerHTML = AREAS.map(a =>
+  `<span class="chip">${a || "Area name"}</span>`).join('');
+
+document.getElementById('gallery-grid').innerHTML = GALLERY.map(g => `
+  <div class="shot">
+    <div>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 8.5A2.5 2.5 0 0 1 5.5 6h1.2l1-1.6h6.6L15.3 6h3.2A2.5 2.5 0 0 1 21 8.5v9A2.5 2.5 0 0 1 18.5 20h-13A2.5 2.5 0 0 1 3 17.5v-9z"/><circle cx="12" cy="13" r="3.4"/></svg>
+      ${g}<br><span style="font-size:11px">photo yahan aayegi</span>
+    </div>
+  </div>`).join('');
+
+const form = document.getElementById('booking-form');
+const success = document.getElementById('success');
+const fields = {
+  name: document.getElementById('f-name'),
+  phone: document.getElementById('f-phone'),
+  address: document.getElementById('f-address'),
+  slot: document.getElementById('f-slot')
+};
+const mark = (el, ok) => el.closest('.field').classList.toggle('invalid', !ok);
+
+function validate() {
+  const okName = fields.name.value.trim().length >= 2;
+  const okPhone = /^[6-9]\d{9}$/.test(fields.phone.value.replace(/\D/g, ""));
+  const okAddr = fields.address.value.trim().length >= 6;
+  const okSlot = fields.slot.value !== "";
+  mark(fields.name, okName); mark(fields.phone, okPhone);
+  mark(fields.address, okAddr); mark(fields.slot, okSlot);
+  return okName && okPhone && okAddr && okSlot;
+}
+
+function bookingText() {
+  const service = document.getElementById('f-service').value || "Pata nahi / sab kuch";
+  const note = document.getElementById('f-note').value.trim();
+  const lines = [
+    "Namaste! Website se pickup booking:",
+    "Naam: " + fields.name.value.trim(),
+    "Phone: " + fields.phone.value.trim(),
+    "Address: " + fields.address.value.trim(),
+    "Pickup slot: " + fields.slot.value,
+    "Service: " + service
+  ];
+  if (note) lines.push("Note: " + note);
+  return lines.join("\n");
+}
+
+form.addEventListener('submit', (e) => {
+  e.preventDefault();
+  if (!validate()) {
+    const bad = form.querySelector('.field.invalid input, .field.invalid select, .field.invalid textarea');
+    if (bad) bad.focus();
+    return;
+  }
+  const text = bookingText();
+  const url = waLink(text);
+  document.getElementById('success-text').textContent = text;
+  document.getElementById('success-link').href = url;
+  success.classList.add('on');
+  window.open(url, '_blank', 'noopener');
+  success.scrollIntoView({ behavior: "smooth", block: "center" });
+});
+
+form.addEventListener('keydown', (e) => {
+  if (e.key === "Enter" && e.target.tagName === "INPUT") { e.preventDefault(); form.requestSubmit(); }
+});
+</script>
+</body>
+</html>
